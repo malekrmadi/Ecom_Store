@@ -32,7 +32,6 @@ const Navbar: React.FC = () => {
         <ul className={`store-nav-links ${isMobileMenuOpen ? "mobile-open" : ""}`}>
           <li><Link to="/" className={location.pathname === "/" ? "active" : ""}>Accueil</Link></li>
           <li><Link to="/categories" className={location.pathname.startsWith("/categories") ? "active" : ""}>Catégories</Link></li>
-          <li><Link to="/admin" className={location.pathname.startsWith("/admin") ? "active" : ""}>Panel Admin</Link></li>
         </ul>
 
         <Link to="/cart" className="nav-cart-btn" style={{ display: "inline-flex", alignItems: "center" }}>
